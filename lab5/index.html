@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>JavaScript String Manipulation Lab</title>
+ <script src="app.js" defer></script>
+ <style>
+ :root {
+ --primary-color: #4CAF50;
+ --text-color: #333;
+ --background-color: #f9f9f9;
+ }
+ body {
+ font-family: Arial, sans-serif;
+ padding: 20px;
+ background-color: var(--background-color);
+ color: var(--text-color);
+ }
+ h1 {
+ color: var(--primary-color);
+ }
+ label {
+ display: block;
+ margin-bottom: 8px;
+ font-weight: bold;
+ }
+ input {
+ width: 100%;
+ max-width: 300px;
+ padding: 8px;
+ margin-bottom: 15px;
+ border: 1px solid #ccc;
+ border-radius: 4px;
+ }
+ .actions button {
+ margin-right: 8px;
+ margin-bottom: 8px;
+ padding: 8px 12px;
+ background-color: var(--primary-color);
+ color: white;
+ border: none;
+ border-radius: 4px;
+ cursor: pointer;
+ transition: background-color 0.3s ease;
+ }
+ .actions button:hover,
+ .actions button:focus {
+ background-color: #388E3C;
+ }
+ .result {
+ margin-top: 20px;
+ background: white;
+ border: 1px solid #ddd;
+ padding: 15px;
+ border-radius: 6px;
+ }
+ .result h3 {
+ margin-top: 0;
+ }
+ </style>
+</head>
+<body>
+ <main>
+ <h1>JavaScript String Manipulation Lab</h1>
+ 
+ <label for="inputString">Enter a string:</label>
+ <input type="text" id="inputString" placeholder="Type something..." 
+aria-describedby="resultText" />
+ <div class="actions">
+ <button id="btnUppercase">Uppercase</button>
+ <button id="btnLowercase">Lowercase</button>
+ <button id="btnReverse">Reverse String</button>
+ <button id="btnPalindrome">Check Palindrome</button>
+ <!-- Modern extension -->
+ <button id="btnCount">Count Characters</button>
+ <button id="btnReplaceVowels">Replace Vowels</button>
+ </div>
+ <div class="result">
+ <h3>Result:</h3>
+ <p id="resultText">Your result will be displayed here.</p>
+ </div>
+ </main>
+ <script src="app.js" defer></script>
+</body>
+</html>

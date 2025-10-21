@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+ <title>JavaScript String Lab</title>
+ <link rel="stylesheet" href="Additional .css">
+ <script src="app.js" defer></script>
+</head>
+<body>
+ <main>
+ <h1>JavaScript String Manipulation Lab</h1>
+ <label for="inputString">Enter a string:</label>
+ <input type="text" id="inputString" placeholder="Type something..." aria-describedby="liveSummary resultText"/>
+ <p id="liveSummary" aria-live="polite" style="margin:8px 0 12px 0;">
+ Start typing to see a live summary…
+ </p>
+ <div class="actions">
+ <button id="btnUppercase" type="button">Uppercase</button>
+ <button id="btnLowercase" type="button">Lowercase</button>
+ <button id="btnReverse" type="button">Reverse String</button>
+ <button id="btnPalindrome" type="button">Check Palindrome</button>
+ <button id="btnCount" type="button">Count Characters</button>
+ <button id="btnReplaceVowels" type="button">Replace Vowels</button>
+ <button id="btnReset" type="button">Reset</button>
+ <label for="liveMode"><strong>Live Preview Mode:</strong></label>
+<select id="liveMode">
+ <option value="none">None</option>
+ <option value="uppercase">Uppercase</option>
+ <option value="lowercase">Lowercase</option>
+ <option value="reverse">Reverse</option>
+ <option value="replaceVowels">Replace Vowels</option>
+</select>
+ </div>
+ <div class="result">
+ <h3>Result:</h3>
+ <p id="resultText">Your result will be displayed here.</p>
+ </div>
+ </main>
+</body>
+</html>
